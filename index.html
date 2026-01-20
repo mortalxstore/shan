@@ -5,7 +5,6 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Mortal Store | Digital Services</title>
 
-  <!-- Google Font -->
   <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
 
   <style>
@@ -17,7 +16,6 @@
       color:#fff;
     }
 
-    /* HERO */
     header{
       min-height:100vh;
       display:flex;
@@ -28,11 +26,13 @@
       background:radial-gradient(circle at top,#1b1b1b,#000);
       padding:40px 20px;
     }
+
     header h1{
       font-size:56px;
       letter-spacing:4px;
       margin:0;
     }
+
     header p{
       color:#aaa;
       margin:15px 0 30px;
@@ -48,6 +48,7 @@
       display:inline-block;
       transition:.3s;
     }
+
     .hero-btns a:hover{transform:scale(1.08)}
     .primary{background:#e10600}
     .secondary{background:#111;border:1px solid #333}
@@ -64,7 +65,6 @@
       margin-bottom:60px;
     }
 
-    /* SERVICE LAYOUT */
     .service{
       display:grid;
       grid-template-columns:1fr 1fr;
@@ -72,16 +72,18 @@
       align-items:center;
       margin-bottom:120px;
     }
+
     .service:nth-child(even){
       direction:rtl;
     }
+
     .service:nth-child(even) .text{
       direction:ltr;
     }
 
-    .service img{
+    .service img,
+    .service svg{
       width:260px;
-      height:auto;
       border-radius:30px;
       background:#000;
       padding:20px;
@@ -92,22 +94,24 @@
       font-size:30px;
       margin-top:0;
     }
+
     .text ul{
       padding-left:20px;
       color:#ddd;
       font-size:16px;
     }
 
-    /* CONTACT */
     #contact{
       background:linear-gradient(135deg,#000,#111);
       border-radius:40px;
     }
+
     .contact-box{
       text-align:center;
       max-width:700px;
       margin:auto;
     }
+
     .contact-box a{
       display:block;
       margin:14px auto;
@@ -118,6 +122,7 @@
       color:#fff;
       font-weight:600;
     }
+
     .wa{background:#25D366}
     .tg{background:#229ED9}
     .ig{background:linear-gradient(45deg,#f58529,#dd2a7b,#8134af,#515bd4)}
@@ -125,9 +130,10 @@
 
     footer{
       text-align:center;
-      padding:40px 20px;
+      padding:50px 20px;
       color:#777;
       font-size:14px;
+      line-height:1.8;
     }
 
     @media(max-width:900px){
@@ -136,7 +142,8 @@
         direction:ltr;
         text-align:center;
       }
-      .service img{
+      .service img,
+      .service svg{
         margin:auto;
       }
     }
@@ -144,7 +151,6 @@
 </head>
 <body>
 
-<!-- HERO -->
 <header>
   <h1>MORTAL STORE</h1>
   <p>Premium Digital Services • Trusted Delivery</p>
@@ -159,13 +165,12 @@
   </div>
 </header>
 
-<!-- INSTAGRAM -->
 <section id="instagram">
   <h2>Instagram Services</h2>
   <div class="service">
-    <img src="https://upload.wikimedia.org/wikipedia/commons/a/a5/Instagram_icon.png" alt="Instagram Logo">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/a/a5/Instagram_icon.png" alt="Instagram">
     <div class="text">
-      <h3>Grow Your Instagram</h3>
+      <h3>Instagram Growth</h3>
       <ul>
         <li>Followers: 1K ₹250 | 5K ₹1200 | 10K ₹2400</li>
         <li>Likes: 1K ₹99 | 5K ₹399</li>
@@ -175,13 +180,12 @@
   </div>
 </section>
 
-<!-- TELEGRAM -->
 <section id="telegram">
   <h2>Telegram Services</h2>
   <div class="service">
-    <img src="https://upload.wikimedia.org/wikipedia/commons/8/82/Telegram_logo.svg" alt="Telegram Logo">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/8/82/Telegram_logo.svg" alt="Telegram">
     <div class="text">
-      <h3>Build Your Telegram Network</h3>
+      <h3>Telegram Network</h3>
       <ul>
         <li>Telegram ID: ₹45 – ₹900</li>
         <li>Old Channel: ₹499 – ₹1,999</li>
@@ -192,22 +196,24 @@
   </div>
 </section>
 
-<!-- FREE FIRE -->
 <section id="gaming">
   <h2>Gaming Services</h2>
-  <div class="service">
-    <img src="https://upload.wikimedia.org/wikipedia/en/5/59/Garena_Free_Fire_logo.png" alt="Free Fire Logo">
-    <div class="text">
+  <div class="service" style="direction:rtl">
+    <svg viewBox="0 0 260 260">
+      <rect width="260" height="260" rx="30" fill="#000"/>
+      <text x="130" y="120" text-anchor="middle" font-size="52" font-weight="800" fill="#fff">FREE</text>
+      <text x="130" y="185" text-anchor="middle" font-size="52" font-weight="800" fill="#f5a623">FIRE</text>
+    </svg>
+    <div class="text" style="direction:ltr">
       <h3>Free Fire IDs</h3>
       <ul>
-        <li>Free Fire ID – Starting from ₹1,000</li>
+        <li>Starting from ₹1,000</li>
         <li>High collection IDs available</li>
       </ul>
     </div>
   </div>
 </section>
 
-<!-- CONTACT -->
 <section id="contact">
   <div class="contact-box">
     <h2>Contact Us</h2>
@@ -219,8 +225,9 @@
 </section>
 
 <footer>
-  <p>⚠️ Services are provided for promotional and personal use only.</p>
-  <p>© Mortal Store</p>
+  © 2026 Mortal Store.<br>
+  All Rights Reserved.<br>
+  Built by <strong>Sabari</strong> | <strong>TEAM SS Network</strong>
 </footer>
 
 </body>
