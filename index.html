@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mortal Store | Digital Services</title>
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    *{box-sizing:border-box;scroll-behavior:smooth}
+    body{
+      margin:0;
+      font-family:'Poppins',sans-serif;
+      background:#0b0b0b;
+      color:#fff;
+    }
+
+    /* HERO */
+    header{
+      min-height:100vh;
+      display:flex;
+      flex-direction:column;
+      justify-content:center;
+      align-items:center;
+      text-align:center;
+      background:radial-gradient(circle at top,#1b1b1b,#000);
+      padding:40px 20px;
+    }
+    header h1{
+      font-size:56px;
+      letter-spacing:4px;
+      margin:0;
+    }
+    header p{
+      color:#aaa;
+      margin:15px 0 30px;
+    }
+
+    .hero-btns a{
+      margin:8px;
+      padding:14px 32px;
+      border-radius:40px;
+      font-weight:600;
+      text-decoration:none;
+      color:#fff;
+      display:inline-block;
+      transition:.3s;
+    }
+    .hero-btns a:hover{transform:scale(1.08)}
+    .primary{background:#e10600}
+    .secondary{background:#111;border:1px solid #333}
+
+    section{
+      padding:90px 20px;
+      max-width:1200px;
+      margin:auto;
+    }
+
+    h2{
+      text-align:center;
+      font-size:38px;
+      margin-bottom:60px;
+    }
+
+    /* SERVICE LAYOUT */
+    .service{
+      display:grid;
+      grid-template-columns:1fr 1fr;
+      gap:50px;
+      align-items:center;
+      margin-bottom:120px;
+    }
+    .service:nth-child(even){
+      direction:rtl;
+    }
+    .service:nth-child(even) .text{
+      direction:ltr;
+    }
+
+    .service img{
+      width:260px;
+      height:auto;
+      border-radius:30px;
+      background:#000;
+      padding:20px;
+      box-shadow:0 20px 60px rgba(0,0,0,.8);
+    }
+
+    .text h3{
+      font-size:30px;
+      margin-top:0;
+    }
+    .text ul{
+      padding-left:20px;
+      color:#ddd;
+      font-size:16px;
+    }
+
+    /* CONTACT */
+    #contact{
+      background:linear-gradient(135deg,#000,#111);
+      border-radius:40px;
+    }
+    .contact-box{
+      text-align:center;
+      max-width:700px;
+      margin:auto;
+    }
+    .contact-box a{
+      display:block;
+      margin:14px auto;
+      padding:15px 26px;
+      max-width:340px;
+      border-radius:40px;
+      text-decoration:none;
+      color:#fff;
+      font-weight:600;
+    }
+    .wa{background:#25D366}
+    .tg{background:#229ED9}
+    .ig{background:linear-gradient(45deg,#f58529,#dd2a7b,#8134af,#515bd4)}
+    .mail{background:#333}
+
+    footer{
+      text-align:center;
+      padding:40px 20px;
+      color:#777;
+      font-size:14px;
+    }
+
+    @media(max-width:900px){
+      .service{
+        grid-template-columns:1fr;
+        direction:ltr;
+        text-align:center;
+      }
+      .service img{
+        margin:auto;
+      }
+    }
+  </style>
+</head>
+<body>
+
+<!-- HERO -->
+<header>
+  <h1>MORTAL STORE</h1>
+  <p>Premium Digital Services • Trusted Delivery</p>
+  <div class="hero-btns">
+    <a class="primary" href="#instagram">Instagram</a>
+    <a class="secondary" href="#telegram">Telegram</a>
+    <a class="secondary" href="#gaming">Free Fire</a>
+    <a class="secondary" href="#contact"
+       onclick="document.getElementById('contact').scrollIntoView({behavior:'smooth'});return false;">
+       Contact
+    </a>
+  </div>
+</header>
+
+<!-- INSTAGRAM -->
+<section id="instagram">
+  <h2>Instagram Services</h2>
+  <div class="service">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/a/a5/Instagram_icon.png" alt="Instagram Logo">
+    <div class="text">
+      <h3>Grow Your Instagram</h3>
+      <ul>
+        <li>Followers: 1K ₹250 | 5K ₹1200 | 10K ₹2400</li>
+        <li>Likes: 1K ₹99 | 5K ₹399</li>
+        <li>Views: 10K ₹99 | 50K ₹399</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- TELEGRAM -->
+<section id="telegram">
+  <h2>Telegram Services</h2>
+  <div class="service">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/8/82/Telegram_logo.svg" alt="Telegram Logo">
+    <div class="text">
+      <h3>Build Your Telegram Network</h3>
+      <ul>
+        <li>Telegram ID: ₹45 – ₹900</li>
+        <li>Old Channel: ₹499 – ₹1,999</li>
+        <li>Request Channel: ₹349</li>
+        <li>Groups, Stars & Gifts</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- FREE FIRE -->
+<section id="gaming">
+  <h2>Gaming Services</h2>
+  <div class="service">
+    <img src="https://upload.wikimedia.org/wikipedia/en/5/59/Garena_Free_Fire_logo.png" alt="Free Fire Logo">
+    <div class="text">
+      <h3>Free Fire IDs</h3>
+      <ul>
+        <li>Free Fire ID – Starting from ₹1,000</li>
+        <li>High collection IDs available</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+  <div class="contact-box">
+    <h2>Contact Us</h2>
+    <a class="wa" href="https://wa.me/917680843644" target="_blank">WhatsApp</a>
+    <a class="tg" href="https://t.me/eviloxt" target="_blank">Telegram</a>
+    <a class="ig" href="https://instagram.com/syed_mortal" target="_blank">Instagram</a>
+    <a class="mail" href="mailto:mortalxstore@gmail.com">Email</a>
+  </div>
+</section>
+
+<footer>
+  <p>⚠️ Services are provided for promotional and personal use only.</p>
+  <p>© Mortal Store</p>
+</footer>
+
+</body>
+</html>
